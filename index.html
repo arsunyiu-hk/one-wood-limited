@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>One Wood Limited — 溫暖極簡・永續木作・Design & Build</title>
+  <meta name="description" content="One Wood Limited 成立於 2004，專注永續材料、溫暖極簡與人本設計的室內設計與工程統包。20 年專業經驗，450+ 完成項目。" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .hero {
+      position: relative;
+      padding: 56px 0 26px;
+      overflow: hidden;
+    }
+    
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+    
+    .hero-card {
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,.22);
+      overflow: hidden;
+      position: relative;
+      min-height: 410px;
+    }
+    
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(10,18,14,.65), rgba(10,18,14,.10)),
+        url("https://sspark.genspark.ai/cfimages?u1=H2%2B3ISOF5OY1fMI3qRjAN5WtMAVQVz%2BCDgjrozt5uZ%2FDxtNtzK%2BbSUQ%2BWfpwyLEzvtWUBiaWrvmyTlRTBJpWeqMzffN2qbat%2Bg%3D%3D&u2=bUCC%2B6ufbEornK9d&width=2560");
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.02);
+      filter: saturate(1.03) contrast(1.02);
+    }
+    
+    .hero-content {
+      position: relative;
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 410px;
+      justify-content: flex-end;
+    }
+    
+    .kicker {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      color: rgba(255,255,255,.85);
+      font-weight: 750;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    
+    .kicker .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 99px;
+      background: #9be7c4;
+      box-shadow: 0 0 0 6px rgba(155,231,196,.14);
+    }
+    
+    h1 {
+      margin: 0;
+      font-size: var(--h1);
+      line-height: 1.05;
+      letter-spacing: -.6px;
+      color: #fff;
+    }
+    
+    .hero-lead {
+      margin: 0;
+      max-width: 62ch;
+      font-size: var(--p);
+      color: rgba(255,255,255,.86);
+    }
+    
+    .hero-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    
+    .stats-card {
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.66);
+      border: 1px solid rgba(31,35,34,.12);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 16px 46px rgba(0,0,0,.08);
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .stats-top {
+      padding: 22px 22px 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    
+    .stats-top h3 {
+      margin: 0;
+      font-size: var(--h3);
+    }
+    
+    .stats-top p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: var(--p);
+    }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    
+    .stat {
+      padding: 18px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    
+    .stat:nth-child(2n) { border-right: none; }
+    .stat:nth-last-child(-n + 2) { border-bottom: none; }
+    
+    .stat strong {
+      font-size: 26px;
+      letter-spacing: -.4px;
+    }
+    
+    .stat span {
+      display: block;
+      color: var(--muted);
+      font-weight: 650;
+      margin-top: 6px;
+    }
+    
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    
+    @media (max-width: 980px) {
+      .grid3 { grid-template-columns: 1fr; }
+    }
+    
+    .card {
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.70);
+      border: 1px solid rgba(31,35,34,.12);
+      box-shadow: 0 14px 36px rgba(0,0,0,.06);
+      padding: 18px;
+    }
+    
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: var(--h3);
+    }
+    
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: var(--p);
+    }
+    
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.72);
+      font-weight: 700;
+      color: rgba(31,35,34,.82);
+      margin: 8px 8px 0 0;
+    }
+    
+    .pill i {
+      width: 10px;
+      height: 10px;
+      border-radius: 99px;
+      background: var(--green);
+      box-shadow: 0 0 0 6px rgba(31,91,69,.12);
+      flex: 0 0 auto;
+    }
+    
+    .case-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    
+    @media (max-width: 980px) {
+      .case-grid { grid-template-columns: 1fr; }
+    }
+    
+    .case {
+      border-radius: var(--radius2);
+      overflow: hidden;
+      border: 1px solid rgba(31,35,34,.12);
+      box-shadow: var(--shadow);
+      background: rgba(255,255,255,.78);
+      position: relative;
+      transition: transform .28s ease, box-shadow .28s ease;
+    }
+    
+    .case:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 66px rgba(0,0,0,.14);
+    }
+    
+    .case-media {
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+    }
+    
+    .case-body {
+      padding: 18px 18px 16px;
+    }
+    
+    .case-tag-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(31,91,69,.10);
+      color: rgba(31,91,69,.95);
+      border: 1px solid rgba(31,91,69,.14);
+      font-weight: 750;
+      font-size: 12px;
+      letter-spacing: .2px;
+    }
+    
+    .case-body h3 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      letter-spacing: -.3px;
+    }
+    
+    .case-body p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: var(--p);
+    }
+    
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+    
+    .meta div {
+      background: rgba(255,255,255,.62);
+      border: 1px solid rgba(31,35,34,.10);
+      border-radius: 14px;
+      padding: 10px 12px;
+    }
+    
+    .meta strong {
+      display: block;
+      font-size: 16px;
+    }
+    
+    .meta span {
+      display: block;
+      color: var(--muted);
+      font-weight: 650;
+      margin-top: 4px;
+      font-size: 13px;
+    }
+    
+    .person {
+      border-radius: var(--radius2);
+      border: 1px solid rgba(31,35,34,.12);
+      background: rgba(255,255,255,.72);
+      box-shadow: 0 14px 36px rgba(0,0,0,.06);
+      overflow: hidden;
+    }
+    
+    .person-top {
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(31,91,69,.18), rgba(122,90,58,.16));
+      border: 1px solid rgba(31,35,34,.10);
+    }
+    
+    .person-top h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+    
+    .role {
+      color: var(--muted);
+      font-weight: 650;
+      font-size: 14px;
+      margin-top: 2px;
+    }
+    
+    .person-body {
+      padding: 16px 18px 18px;
+    }
+    
+    .person-body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: var(--p);
+    }
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+    
+    @media (max-width: 980px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    
+    .contact-card {
+      border-radius: var(--radius2);
+      border: 1px solid rgba(31,35,34,.12);
+      background: rgba(255,255,255,.72);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    
+    .contact-header {
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    
+    .contact-header h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+    
+    .contact-header p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: var(--p);
+    }
+    
+    .contact-body {
+      padding: 16px 18px 18px;
+    }
+    
+    .kv {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    
+    .kv:last-child {
+      border-bottom: none;
+    }
+    
+    .kv b {
+      color: rgba(31,35,34,.82);
+    }
+    
+    .kv span,
+    .kv a {
+      color: rgba(31,35,34,.82);
+      font-weight: 650;
+    }
+    
+    form {
+      display: grid;
+      gap: 10px;
+    }
+    
+    label {
+      font-weight: 750;
+      font-size: 13px;
+      color: rgba(31,35,34,.85);
+    }
+    
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(31,35,34,.14);
+      background: rgba(255,255,255,.78);
+      font: inherit;
+      outline: none;
+      transition: border-color .18s ease, transform .18s ease;
+    }
+    
+    input:focus,
+    textarea:focus {
+      border-color: rgba(31,91,69,.40);
+    }
+    
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="One Wood Limited">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="46" stroke="#7a5a3a" stroke-width="2" fill="none" opacity="0.3"/>
+          <circle cx="50" cy="50" r="38" stroke="#7a5a3a" stroke-width="1.5" fill="none" opacity="0.5"/>
+          <circle cx="50" cy="50" r="30" stroke="#1f5b45" stroke-width="2" fill="none" opacity="0.7"/>
+          <path d="M50 20 L50 80" stroke="#1f5b45" stroke-width="4" stroke-linecap="round"/>
+          <path d="M50 35 Q40 40 35 45" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M50 35 Q60 40 65 45" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M50 50 Q42 53 38 58" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <path d="M50 50 Q58 53 62 58" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <circle cx="50" cy="50" r="6" fill="#1f5b45" opacity="0.8"/>
+          <circle cx="50" cy="50" r="3" fill="#fbfaf7" opacity="0.9"/>
+        </svg>
+        <div class="brand-text">
+          <strong>ONE WOOD</strong>
+          <small>EST. 2004</small>
+        </div>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">關於我們</a></li>
+          <li><a href="#services">服務</a></li>
+          <li><a href="#cases">案例</a></li>
+          <li><a href="#team">團隊</a></li>
+          <li><a href="#contact">聯絡</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn menuBtn" href="#menu" id="menuBtn" aria-label="Open menu">選單</a>
+        <a class="btn" href="cases.html">查看案例</a>
+        <a class="btn primary" href="#contact">免費諮詢</a>
+      </div>
+    </div>
+
+    <div class="drawer" id="drawer">
+      <a href="#about">關於我們</a>
+      <a href="#services">服務</a>
+      <a href="#cases">案例</a>
+      <a href="#team">團隊</a>
+      <a href="#contact">聯絡</a>
+      <a href="cases.html">查看所有案例</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-card reveal">
+        <div class="hero-media" role="img" aria-label="Forest and sustainability hero image"></div>
+        <div class="hero-content">
+          <div class="kicker"><span class="dot"></span> Design & Build・永續木作・溫暖極簡</div>
+          <h1>以木為本，打造可持續的日常。</h1>
+          <p class="hero-lead">
+            One Wood Limited 成立於 2004，聚焦永續材料（FSC、低 VOC、E0/E1 板材）、人本動線與細緻工藝，
+            提供住宅與商業空間的設計與工程統包。
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#cases">看案例</a>
+            <a class="btn" href="#services">了解服務</a>
+            <a class="btn" href="#contact">取得報價</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="stats-card reveal" aria-label="Company highlights">
+        <div class="stats-top">
+          <h3>20 年專注：綠色裝修與木作整合</h3>
+          <p>從設計到落地，兼顧美學、健康與可持續。</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat">
+            <strong>2004</strong>
+            <span>成立年份</span>
+          </div>
+          <div class="stat">
+            <strong>20+</strong>
+            <span>年資專業</span>
+          </div>
+          <div class="stat">
+            <strong>450+</strong>
+            <span>完成項目</span>
+          </div>
+          <div class="stat">
+            <strong>FREE</strong>
+            <span>免費諮詢</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>關於 One Wood Limited</h2>
+        <p>
+          我們相信「溫暖極簡」可以同時做到：更少浪費、更好的室內健康、更耐看的空間質感。
+          核心主張包含永續（FSC、低 VOC、E0/E1 板材）、人本與工藝精神。
+        </p>
+      </div>
+
+      <div class="grid3">
+        <div class="card reveal">
+          <h3>永續材料</h3>
+          <p>以可追溯木材與低排放材料策略，降低環境與室內 VOC 負擔。</p>
+          <span class="pill"><i></i>FSC 認證</span>
+          <span class="pill"><i></i>低 VOC</span>
+          <span class="pill"><i></i>E0 / E1 板材</span>
+        </div>
+        <div class="card reveal">
+          <h3>溫暖極簡（Warm Minimalism）</h3>
+          <p>以留白與材質層次取代堆疊裝飾，讓光線、木紋與比例成為主角。</p>
+          <span class="pill"><i></i>材質克制</span>
+          <span class="pill"><i></i>柔和光感</span>
+          <span class="pill"><i></i>原木美學</span>
+        </div>
+        <div class="card reveal">
+          <h3>以人為本（Human‑Centric）</h3>
+          <p>由動線、收納與日常使用情境出發，將「好用」做成「好看」。</p>
+          <span class="pill"><i></i>動線優化</span>
+          <span class="pill"><i></i>收納整合</span>
+          <span class="pill"><i></i>耐用細節</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>核心服務範疇（Design & Build）</h2>
+        <p>以「設計 × 工程 × 物料策略」整合交付，降低溝通成本並提升落地一致性。</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card reveal">
+          <h3>室內設計</h3>
+          <p>以風格一致性、機能規劃、材質與照明策略，建立可長期使用的空間系統。</p>
+        </div>
+        <div class="card reveal">
+          <h3>工程統包</h3>
+          <p>整合工序排程、品質控管與現場協調，縮短決策鏈、降低返工風險。</p>
+        </div>
+        <div class="card reveal">
+          <h3>木作與訂製</h3>
+          <p>以工藝為核心，將收納、展示、比例與觸感做進細節裡。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <h2>精選案例</h2>
+        <p>以下案例展現 One Wood 的設計語彙與工藝質感。點擊查看完整圖集與項目細節。</p>
+      </div>
+
+      <div class="case-grid">
+        <!-- Sierra Sea - 主推 (使用新 AI 圖) -->
+        <a href="cases/sierra-sea.html" class="case reveal">
+          <div class="case-media" style="background-image: url('https://www.genspark.ai/api/files/s/Jkq05LBT?cache_control=3600');"></div>
+          <div class="case-body">
+            <div class="case-tag-row">
+              <span class="tag">住宅設計</span>
+              <span class="tag">Japandi 風格</span>
+              <span class="tag">主推案例</span>
+            </div>
+            <h3>Sierra Sea</h3>
+            <p>溫潤日系海景住宅，以淺色橡木、米白色調與柔和光線，營造寧靜療癒的生活空間。含 10 張概念圖集。</p>
+            <div class="meta">
+              <div><strong>700 sq.ft</strong><span>面積</span></div>
+              <div><strong>68 天</strong><span>工期</span></div>
+              <div><strong>2026</strong><span>年份</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- The Shining Heights -->
+        <a href="cases/the-shining-heights.html" class="case reveal">
+          <div class="case-media" style="background-image: linear-gradient(135deg, rgba(31,91,69,.06), rgba(122,90,58,.10)), url('https://www.genspark.ai/api/files/s/fUDS2Rkb?cache_control=3600');"></div>
+          <div class="case-body">
+            <div class="case-tag-row">
+              <span class="tag">住宅設計</span>
+              <span class="tag">現代奢華</span>
+              <span class="tag">綠色裝修</span>
+            </div>
+            <h3>大角咀 亮賢居</h3>
+            <p>現代奢華 × 綠色裝修，以大理石、米白色調與永續材料，打造健康奢華的居家空間。</p>
+            <div class="meta">
+              <div><strong>3,075 sq.ft</strong><span>面積</span></div>
+              <div><strong>125 天</strong><span>工期</span></div>
+              <div><strong>2025</strong><span>年份</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Urban Oasis Café -->
+        <a href="cases/urban-oasis-cafe.html" class="case reveal">
+          <div class="case-media" style="background-image: linear-gradient(135deg, rgba(31,91,69,.10), rgba(10,18,14,.20)), url('https://sspark.genspark.ai/cfimages?u1=di19XgSqSCYeULMWl3bo%2BiuYadkx1U367sUqYAw5soOXEd9MN2bh2OED9AC%2BVTQepIUL46ctxWb6ciPitTT4HyfaSC%2Bsjh3qfKhxX49B%2Bq1nia%2FJKT7hzP8IEmizFF%2BphXZYKnHARbbFGzI2YTguI3xJzycAsJLdsYwDhQQeiGyo%2Fo8TmqME1KO3kAhNcNxprCe4N4bjA0PAm%2FbsoDsQ1IG7qs1Wz0oy08Ojj2VI3g%3D%3D&u2=2FJudBy%2FRf2hkGra&width=2560');"></div>
+          <div class="case-body">
+            <div class="case-tag-row">
+              <span class="tag">商業設計</span>
+              <span class="tag">動線優化</span>
+            </div>
+            <h3>旺角 Urban Oasis Café</h3>
+            <p>商業空間設計，著重動線優化、品牌氛圍與燈光情緒，兼顧營運與體驗。</p>
+            <div class="meta">
+              <div><strong>1,200 sq.ft</strong><span>面積</span></div>
+              <div><strong>55 天</strong><span>工期</span></div>
+              <div><strong>+25% ROI</strong><span>營運影響</span></div>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="reveal" style="text-align: center; margin-top: 28px;">
+        <a class="btn primary" href="cases.html">查看所有案例</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team">
+    <div class="container">
+      <div class="section-head">
+        <h2>核心管理團隊</h2>
+        <p>團隊成員具備 20-30 年業界經驗，專注於設計、工程與營運管理。</p>
+      </div>
+
+      <div class="grid3">
+        <div class="person reveal">
+          <div class="person-top">
+            <div style="display:flex; gap:12px; align-items:center;">
+              <img src="https://www.genspark.ai/api/files/s/IXq0Hciv?cache_control=3600" alt="Kenny YIP" class="avatar" style="width:60px; height:60px; border-radius:50%; object-fit:cover;">
+              <div>
+                <h3>Kenny YIP</h3>
+                <div class="role">Chief Designer</div>
+              </div>
+            </div>
+          </div>
+          <div class="person-body">
+            <p>以「溫暖極簡」與人本視角建立空間語言，並以材質/燈光/比例控制質感。</p>
+          </div>
+        </div>
+
+        <div class="person reveal">
+          <div class="person-top">
+            <div style="display:flex; gap:12px; align-items:center;">
+              <img src="https://www.genspark.ai/api/files/s/z2HSCZgh?cache_control=3600" alt="Wah TONG" class="avatar" style="width:60px; height:60px; border-radius:50%; object-fit:cover;">
+              <div>
+                <h3>Wah TONG</h3>
+                <div class="role">Project Manager</div>
+              </div>
+            </div>
+          </div>
+          <div class="person-body">
+            <p>專注工程管理與現場控管，讓設計意圖有效轉換成可被交付的細節。</p>
+          </div>
+        </div>
+
+        <div class="person reveal">
+          <div class="person-top">
+            <div style="display:flex; gap:12px; align-items:center;">
+              <img src="https://www.genspark.ai/api/files/s/CIUw1nFV?cache_control=3600" alt="Joy NG" class="avatar" style="width:60px; height:60px; border-radius:50%; object-fit:cover;">
+              <div>
+                <h3>Joy NG</h3>
+                <div class="role">Operations</div>
+              </div>
+            </div>
+          </div>
+          <div class="person-body">
+            <p>統籌項目落地與跨工種協調，確保進度、品質與客戶溝通節奏一致。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>聯絡我們</h2>
+        <p>支援電話 / WhatsApp / Email。你也可以先留言需求，我們再回覆下一步資料與流程。</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="contact-header">
+            <div>
+              <h3>Start Your Green Home Journey</h3>
+              <p>免費諮詢・透明報價・彈性付款方案</p>
+            </div>
+            <a class="btn primary" href="tel:+85226689712">立即致電</a>
+          </div>
+          <div class="contact-body">
+            <div class="kv">
+              <b>Call Us</b>
+              <span><a class="underline" href="tel:+85226689712">+852 2668 9712</a></span>
+            </div>
+            <div class="kv">
+              <b>WhatsApp</b>
+              <span><a class="underline" href="https://wa.me/85295555124" target="_blank" rel="noopener">+852 9555 5124</a></span>
+            </div>
+            <div class="kv">
+              <b>Email</b>
+              <span><a class="underline" href="mailto:info@onewood.com.hk">info@onewood.com.hk</a></span>
+            </div>
+            <div class="kv">
+              <b>Office</b>
+              <span>九龍紅磡黃埔邨德文街德文大廈E2鋪</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <div class="contact-header">
+            <div>
+              <h3>快速詢價 / 預約</h3>
+              <p>此表單為前端示範；上線可接 CRM、Email 或 WhatsApp 自動回覆。</p>
+            </div>
+          </div>
+          <div class="contact-body">
+            <form id="leadForm" action="https://formspree.io/f/xykrjwab" method="POST">
+              <div>
+                <label for="name">姓名</label>
+                <input id="name" name="name" type="text" placeholder="例如：陳小姐" required />
+              </div>
+              <div>
+                <label for="phone">電話 / WhatsApp</label>
+                <input id="phone" name="phone" type="tel" placeholder="例如：+852 9xxx xxxx" required />
+              </div>
+              <div>
+                <label for="type">項目類型</label>
+                <input id="type" name="type" type="text" placeholder="住宅 / 商舖 / 辦公室" />
+              </div>
+              <div>
+                <label for="message">需求描述</label>
+                <textarea id="message" name="message" rows="4" placeholder="想要的風格、面積、預算、期望工期…"></textarea>
+              </div>
+              <input type="hidden" name="_subject" value="One Wood Limited - 新的客戶查詢" />
+              <input type="hidden" name="_replyto" value="arsunyiu@gmail.com" />
+              <input type="hidden" name="_next" value="https://kimiqojk.gensparkspace.com/#contact" />
+              <button class="btn primary" type="submit">送出查詢</button>
+              <div class="note" id="formNote" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div>© <span id="year"></span> One Wood Limited（一木）</div>
+      <div>
+        <a class="underline" href="#top">回到頂部</a> ·
+        <a class="underline" href="cases.html">案例</a> ·
+        <a class="underline" href="#contact">聯絡我們</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

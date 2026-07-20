@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>案例作品 | One Wood Limited — 溫暖極簡・永續木作</title>
+  <meta name="description" content="One Wood Limited 精選案例：住宅與商業空間設計，以溫暖極簡風格、永續材料與人本設計打造高質感生活空間。" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .cases-hero {
+      padding: 48px 0 32px;
+      background: linear-gradient(180deg, rgba(31,91,69,.04), transparent);
+    }
+    
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 18px;
+      padding: 32px 0 56px;
+    }
+    
+    @media (max-width: 768px) {
+      .cases-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    .case-card {
+      border-radius: var(--radius2);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.78);
+      box-shadow: 0 14px 36px rgba(0,0,0,.06);
+      transition: transform .28s ease, box-shadow .28s ease;
+      position: relative;
+    }
+    
+    .case-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 56px rgba(0,0,0,.12);
+    }
+    
+    .case-card.featured {
+      border: 2px solid var(--green);
+      box-shadow: 0 18px 46px rgba(31,91,69,.16);
+    }
+    
+    .case-card.featured::before {
+      content: "主推案例";
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--green);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 750;
+      font-size: 12px;
+      letter-spacing: .4px;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(31,91,69,.3);
+    }
+    
+    .case-cover {
+      height: 240px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .case-cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10,18,14,.0), rgba(10,18,14,.24));
+      opacity: 0;
+      transition: opacity .3s ease;
+    }
+    
+    .case-card:hover .case-cover::after {
+      opacity: 1;
+    }
+    
+    .case-body {
+      padding: 18px 18px 20px;
+    }
+    
+    .case-body h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      letter-spacing: -.3px;
+    }
+    
+    .case-body p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    
+    .case-meta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    
+    .case-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 650;
+    }
+    
+    .case-meta-item strong {
+      color: var(--ink);
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="One Wood Limited">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="46" stroke="#7a5a3a" stroke-width="2" fill="none" opacity="0.3"/>
+          <circle cx="50" cy="50" r="38" stroke="#7a5a3a" stroke-width="1.5" fill="none" opacity="0.5"/>
+          <circle cx="50" cy="50" r="30" stroke="#1f5b45" stroke-width="2" fill="none" opacity="0.7"/>
+          <path d="M50 20 L50 80" stroke="#1f5b45" stroke-width="4" stroke-linecap="round"/>
+          <path d="M50 35 Q40 40 35 45" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M50 35 Q60 40 65 45" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M50 50 Q42 53 38 58" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <path d="M50 50 Q58 53 62 58" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <circle cx="50" cy="50" r="6" fill="#1f5b45" opacity="0.8"/>
+          <circle cx="50" cy="50" r="3" fill="#fbfaf7" opacity="0.9"/>
+        </svg>
+        <div class="brand-text">
+          <strong>ONE WOOD</strong>
+          <small>EST. 2004</small>
+        </div>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#about">關於我們</a></li>
+          <li><a href="index.html#services">服務</a></li>
+          <li><a href="cases.html">案例</a></li>
+          <li><a href="index.html#team">團隊</a></li>
+          <li><a href="index.html#contact">聯絡</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn menuBtn" href="#menu" id="menuBtn" aria-label="Open menu">選單</a>
+        <a class="btn primary" href="index.html#contact">免費諮詢</a>
+      </div>
+    </div>
+
+    <div class="drawer" id="drawer">
+      <a href="index.html#about">關於我們</a>
+      <a href="index.html#services">服務</a>
+      <a href="cases.html">案例</a>
+      <a href="index.html#team">團隊</a>
+      <a href="index.html#contact">聯絡</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="cases-hero">
+    <div class="container">
+      <div class="section-head reveal">
+        <h1 style="margin: 0 0 12px; font-size: var(--h1); letter-spacing: -.6px;">案例作品</h1>
+        <p style="margin: 0; font-size: var(--p); max-width: 72ch;">
+          One Wood Limited 精選住宅與商業空間設計案例。從溫潤日系海景住宅、綠色永續裝修，到商業空間動線優化，
+          每個項目都以溫暖極簡風格、永續材料策略與人本設計理念，打造高質感、可持續的生活與工作空間。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cases-grid">
+        <!-- Sierra Sea - 主推案例 (使用新 AI 圖) -->
+        <a href="cases/sierra-sea.html" class="case-card featured reveal">
+          <div class="case-cover" style="background-image: url('https://www.genspark.ai/api/files/s/Jkq05LBT?cache_control=3600');"></div>
+          <div class="case-body">
+            <div class="case-tags" style="margin-bottom: 10px;">
+              <span class="tag">住宅設計</span>
+              <span class="tag">Japandi 風格</span>
+            </div>
+            <h3>Sierra Sea</h3>
+            <p>溫潤日系海景住宅，以淺色橡木、米白色調與柔和光線，營造寧靜療癒的生活空間。</p>
+            <div class="case-meta-row">
+              <div class="case-meta-item"><strong>700 sq.ft</strong></div>
+              <div class="case-meta-item"><strong>68 天</strong></div>
+              <div class="case-meta-item"><strong>2026</strong></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- The Shining Heights -->
+        <a href="cases/the-shining-heights.html" class="case-card reveal">
+          <div class="case-cover" style="background-image: linear-gradient(135deg, rgba(31,91,69,.06), rgba(122,90,58,.10)), url('https://www.genspark.ai/api/files/s/fUDS2Rkb?cache_control=3600');"></div>
+          <div class="case-body">
+            <div class="case-tags" style="margin-bottom: 10px;">
+              <span class="tag">住宅設計</span>
+              <span class="tag">現代奢華</span>
+              <span class="tag">綠色裝修</span>
+            </div>
+            <h3>大角咀 亮賢居</h3>
+            <p>現代奢華 × 綠色裝修，以大理石、米白色調與永續材料，打造健康奢華的居家空間。</p>
+            <div class="case-meta-row">
+              <div class="case-meta-item"><strong>3,075 sq.ft</strong></div>
+              <div class="case-meta-item"><strong>125 天</strong></div>
+              <div class="case-meta-item"><strong>2025</strong></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Urban Oasis Café -->
+        <a href="cases/urban-oasis-cafe.html" class="case-card reveal">
+          <div class="case-cover" style="background-image: linear-gradient(135deg, rgba(31,91,69,.10), rgba(10,18,14,.20)), url('https://sspark.genspark.ai/cfimages?u1=di19XgSqSCYeULMWl3bo%2BiuYadkx1U367sUqYAw5soOXEd9MN2bh2OED9AC%2BVTQepIUL46ctxWb6ciPitTT4HyfaSC%2Bsjh3qfKhxX49B%2Bq1nia%2FJKT7hzP8IEmizFF%2BphXZYKnHARbbFGzI2YTguI3xJzycAsJLdsYwDhQQeiGyo%2Fo8TmqME1KO3kAhNcNxprCe4N4bjA0PAm%2FbsoDsQ1IG7qs1Wz0oy08Ojj2VI3g%3D%3D&u2=2FJudBy%2FRf2hkGra&width=2560');"></div>
+          <div class="case-body">
+            <div class="case-tags" style="margin-bottom: 10px;">
+              <span class="tag">商業設計</span>
+              <span class="tag">動線優化</span>
+            </div>
+            <h3>旺角 Urban Oasis Café</h3>
+            <p>商業空間設計，著重動線優化、品牌氛圍與燈光情緒，兼顧營運與體驗。</p>
+            <div class="case-meta-row">
+              <div class="case-meta-item"><strong>1,200 sq.ft</strong></div>
+              <div class="case-meta-item"><strong>55 天</strong></div>
+              <div class="case-meta-item"><strong>+25% ROI</strong></div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="reveal" style="text-align: center; padding: 32px 0;">
+        <p style="margin: 0 0 18px; color: var(--muted); font-size: var(--p);">
+          想了解更多案例細節或預約免費諮詢？
+        </p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+          <a class="btn primary" href="index.html#contact">預約免費諮詢</a>
+          <a class="btn" href="tel:+85226689712">致電 +852 2668 9712</a>
+          <a class="btn" href="https://wa.me/85295555124" target="_blank" rel="noopener">WhatsApp 聯絡</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div>© <span id="year"></span> One Wood Limited（一木）</div>
+      <div>
+        <a class="underline" href="index.html">首頁</a> ·
+        <a class="underline" href="cases.html">案例</a> ·
+        <a class="underline" href="index.html#contact">聯絡我們</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
